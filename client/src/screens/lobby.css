@@ -1,0 +1,98 @@
+/* lobby.css */
+/* /font-family: 'Lato', sans-serif;/ */
+/* Overall Page Style */
+/* Body background with night sky gradient */
+.lobby-body {
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, #20224d, #100f0f);
+
+}
+
+/* Main form wrapper */
+.lobby-container {
+    background-color: #0a0f29;
+    opacity: 0.85;
+    border-radius: 12px;
+    padding: 30px 40px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+/* Heading */
+.lobby-container h1 {
+    color: white;
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+/* Input styles */
+.lobby-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #444;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.lobby-form input:focus {
+    border-bottom: 2px solid white;
+}
+
+.lobby-form input::placeholder {
+    color: white;
+    font-weight: 500;
+}
+
+/* Button styles */
+.lobby-form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #305CDE;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lobby-form button:hover {
+    background-color: #2c54cc;
+    box-shadow: 0 0 15px rgba(44, 84, 204, 0.5); /* soft blue glow */
+}
+
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .lobby-container {
+        padding: 20px;
+    }
+
+    .lobby-container h1 {
+        font-size: 24px;
+    }
+
+    .lobby-form input {
+        font-size: 14px;
+    }
+
+    .lobby-form button {
+        font-size: 15px;
+    }
+}
